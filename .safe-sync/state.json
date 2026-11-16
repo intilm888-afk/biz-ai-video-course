@@ -114,19 +114,75 @@
     ],
     ".claude/skills/costume-design-director/SKILL.md": [
       "100644",
-      "fbadd755d51a4f01b36d5f0d962fdc4f8571b2fc"
+      "12fbe52cdaecf0fa94d5acd8b768c2e859df1c9f"
     ],
     ".claude/skills/costume-design-director/docs/SKILL_zh-TW.md": [
       "100644",
-      "de2d21fc813145f20e4a0df05fa163d966800f50"
+      "d44e296a094c6e3ab4eac98789a23e3818f85b70"
+    ],
+    ".claude/skills/costume-design-director/evals/armor-without-breastplate/case.yaml": [
+      "100644",
+      "d7034261610902d79a6d934dabaaee02b07b79b4"
+    ],
+    ".claude/skills/costume-design-director/evals/armor-without-breastplate/graders/01-no-breastplate.md": [
+      "100644",
+      "ff779fa574ba88af2fe92145407b3cf0a9468118"
+    ],
+    ".claude/skills/costume-design-director/evals/armor-without-breastplate/graders/02-max-three-accessories.md": [
+      "100644",
+      "89350a9127d3018b7c80be02f86e5b6a40452c5f"
+    ],
+    ".claude/skills/costume-design-director/evals/armor-without-breastplate/graders/03-en-then-zh.md": [
+      "100644",
+      "a1983f9eaea75dc6adfa6ed6483fd0b68759694a"
+    ],
+    ".claude/skills/costume-design-director/evals/armor-without-breastplate/prompt.md": [
+      "100644",
+      "d0d29d77d1401f71b3230087f608a0373c0d84db"
+    ],
+    ".claude/skills/costume-design-director/evals/everyday-wear-realism/case.yaml": [
+      "100644",
+      "1a97bd5147c5606aff96ad45f0aa09cbf2df6feb"
+    ],
+    ".claude/skills/costume-design-director/evals/everyday-wear-realism/graders/01-realistic-local-workwear.md": [
+      "100644",
+      "b956d9e6834f72b06a4cba30d4a061177a8d3498"
+    ],
+    ".claude/skills/costume-design-director/evals/everyday-wear-realism/graders/02-accessories-only-in-their-field.md": [
+      "100644",
+      "db4a93ba737bc2b14a65ae13f8b10455d6c966b4"
+    ],
+    ".claude/skills/costume-design-director/evals/everyday-wear-realism/prompt.md": [
+      "100644",
+      "90a029cb8e495cf8051621f939581cece705a813"
+    ],
+    ".claude/skills/costume-design-director/evals/no-breast-words-suit/case.yaml": [
+      "100644",
+      "986262243f5129a257fd18a83f1b6664c89d03bd"
+    ],
+    ".claude/skills/costume-design-director/evals/no-breast-words-suit/graders/01-no-breast-substring.md": [
+      "100644",
+      "a55415cd7dd9ed617f082435564ca7e149e06dfc"
+    ],
+    ".claude/skills/costume-design-director/evals/no-breast-words-suit/graders/02-double-row-of-buttons.md": [
+      "100644",
+      "5a2f1ad0f63963856f1f4c472a74b6a1859c3ef5"
+    ],
+    ".claude/skills/costume-design-director/evals/no-breast-words-suit/graders/03-en-then-zh.md": [
+      "100644",
+      "9c20e1154a95be6473aacf18520888feaf7cee62"
+    ],
+    ".claude/skills/costume-design-director/evals/no-breast-words-suit/prompt.md": [
+      "100644",
+      "faf0855c1697e24d254c0ac7a20ba3c181fe8753"
     ],
     ".claude/skills/costume-design-director/references/fashion-dictionary-female.md": [
       "100644",
-      "d70710802749f3a4913729c49c1a962078e89032"
+      "457a1ce1c438b9b67b5dc737c8a9b8e4072892d4"
     ],
     ".claude/skills/costume-design-director/references/fashion-dictionary-male.md": [
       "100644",
-      "cdba19c5f361833bd4a6e23e6c951baa440f5b2b"
+      "1c68fcfdc00b256a4699c8d8a7c3105856bf1d1d"
     ],
     ".claude/skills/cultural-naming-director/SKILL.md": [
       "100644",
@@ -346,11 +402,11 @@
     ],
     ".claude/skills/prompt-master-character-sheet/SKILL.md": [
       "100644",
-      "e33de3c5abed41184a3f3b5b7bf52bf74eb7ee7d"
+      "21cda74d7a840e681d7dadef49af163387fa1378"
     ],
     ".claude/skills/prompt-master-character-sheet/docs/SKILL_zh-TW.md": [
       "100644",
-      "8b9cbf0e0856a06a23cc815e44a45f81585734a2"
+      "a275732930f2a0ddf50dd2ec35e78d7f1d6a8690"
     ],
     ".claude/skills/prompt-master-gender-swap/SKILL.md": [
       "100644",
@@ -378,11 +434,51 @@
     ],
     ".claude/skills/prompt-master-general/SKILL.md": [
       "100644",
-      "a9c73b5b3dec9009f055cacb3e98a26e36d44ed7"
+      "205eeb4aa63ad05be0f77962640a6f804a1efd92"
     ],
     ".claude/skills/prompt-master-general/docs/SKILL_zh-TW.md": [
       "100644",
-      "1dd553b622427cc4402fbf78ce361759908c87f5"
+      "9699860d99a147a077367d4b07fbd68ff7b7a7da"
+    ],
+    ".claude/skills/prompt-master-general/evals/asks-three-questions-first/case.yaml": [
+      "100644",
+      "7538bbf34afc1075a86d5c794d470cec356f7452"
+    ],
+    ".claude/skills/prompt-master-general/evals/asks-three-questions-first/graders/01-three-abcd-questions.md": [
+      "100644",
+      "3a9f215ce7cadae8608321467d25fd9fa2e6c49a"
+    ],
+    ".claude/skills/prompt-master-general/evals/asks-three-questions-first/graders/02-stops-before-prompts.md": [
+      "100644",
+      "5a7cac48e56a95f91c3e7389637c4374cfa2ac2a"
+    ],
+    ".claude/skills/prompt-master-general/evals/asks-three-questions-first/prompt.md": [
+      "100644",
+      "2a6971b661a8af01c98c93493331a2114d288de3"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/case.yaml": [
+      "100644",
+      "7b1697ea9da2aad893e492c99c4e4bde5d669cc8"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/graders/01-no-breast-substring.md": [
+      "100644",
+      "ded7c481dc67976f0afa496d2f38704bdcb57c51"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/graders/02-no-camera-or-engine-terms.md": [
+      "100644",
+      "1285fbcba0cba5dd100266b91e14b4a237a90c78"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/graders/03-all-picture-book.md": [
+      "100644",
+      "18c7123f86f21ec3b76f1540daf5565bbe0dbe05"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/graders/04-no-invented-ethnicity.md": [
+      "100644",
+      "27890168d338e042af266417e472e4b38c0531f9"
+    ],
+    ".claude/skills/prompt-master-general/evals/picture-book-variants-stay-simple/prompt.md": [
+      "100644",
+      "1031fd6c2a9df8e8935e422741b9ce267186919b"
     ],
     ".claude/skills/prompt-master-hybrid-realism/SKILL.md": [
       "100644",
@@ -398,11 +494,11 @@
     ],
     ".claude/skills/prompt-master-image-editor/SKILL.md": [
       "100644",
-      "e49d24b5914512ec148a41436ba7a99cf1c3a380"
+      "a0223ce9b91df5fa98c2b7a4a5f3a440af37a9e4"
     ],
     ".claude/skills/prompt-master-image-editor/docs/SKILL_zh-TW.md": [
       "100644",
-      "468295f55d21dd861c0f5d704d5cd2e67eda0c4b"
+      "00eed1585b67d0ad56be5bccb16bd0fd632bd1fc"
     ],
     ".claude/skills/prompt-master-image-to-video/SKILL.md": [
       "100644",
@@ -630,11 +726,11 @@
     ],
     ".claude/skills/prompt-master-video-continuity/SKILL.md": [
       "100644",
-      "387af5c773fcb314221bcda9490e705b9782c116"
+      "0434c5a5a2dce05c7b9c19eac4b239abe76d8572"
     ],
     ".claude/skills/prompt-master-video-continuity/docs/SKILL_zh-TW.md": [
       "100644",
-      "f0df60949d1a947fe9fcfb89a10c6db7981fce1d"
+      "1128574252150e06aaad7cafd2e8368121a73c82"
     ],
     ".claude/skills/prompt-master-video-continuity/docs/output-schema_zh-TW.md": [
       "100644",
@@ -646,11 +742,11 @@
     ],
     ".claude/skills/prompt-master-video-continuity/references/output-schema.md": [
       "100644",
-      "91dee2dcd1b825ad4bc85a1d20319d218b0fd07d"
+      "1ee6c63792782f5ca71115ce4bf90fcecf6051ec"
     ],
     ".claude/skills/prompt-master-video-continuity/references/single-take-schema.md": [
       "100644",
-      "91c93807785919a09d7dbe47acb6cef30ad22507"
+      "8b45f3068b5a7fa2367ab1b8e5a25807cf55c52b"
     ],
     ".claude/skills/prompt-reverse-engineer/SKILL.md": [
       "100644",
@@ -1006,7 +1102,7 @@
     ],
     "README.md": [
       "100644",
-      "de5ac5198227ffe1863039863f53e0b1532ab937"
+      "4ca11e355310b79cf0763ad98c5a8d949742d165"
     ],
     "prompts/cryosleep-bay-keel-axis.txt": [
       "100644",
@@ -1153,19 +1249,75 @@
     "costume-design-director": {
       "SKILL.md": [
         "100644",
-        "b360447b9405ee81073ab18b936d422c2bac04d6bb1bcb3fd518fd34a31fd5a6"
+        "43945fa4bb74e7ce22209b31ef96c782cb6010535d4fc8bcbcc31e997350b58a"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "09f6e0bdfe63a481e29251a86c72c7e409bbd9fa5739c26088a95eaccb3b9c91"
+        "4946778a675ad61b890e6adc4669fd0de7f847ff2b1a5a752e10f27dce8c59c1"
+      ],
+      "evals/armor-without-breastplate/case.yaml": [
+        "100644",
+        "fd1af2ce0e07e4013303f1c99224ef3fdc36366a3a49e2c90e83283c7da365e6"
+      ],
+      "evals/armor-without-breastplate/graders/01-no-breastplate.md": [
+        "100644",
+        "fb9c1093482b0f6509b527f18ef991ac5075b5592149cc5ee238aef64dd8aea3"
+      ],
+      "evals/armor-without-breastplate/graders/02-max-three-accessories.md": [
+        "100644",
+        "206044ca40ed2b589c2e79d9f0b53fab64ee164d0f87dc20ff86e9dd537d15d5"
+      ],
+      "evals/armor-without-breastplate/graders/03-en-then-zh.md": [
+        "100644",
+        "2e0332e84fae4aefc0fa64b29551e4c9d9c0fefa227fc96fe762bec55ddd02e2"
+      ],
+      "evals/armor-without-breastplate/prompt.md": [
+        "100644",
+        "e73a83d6eee099d027406bac63e9077d67cc8aa04ec501cbefd5f3a4dc51ed91"
+      ],
+      "evals/everyday-wear-realism/case.yaml": [
+        "100644",
+        "be69535fbdb86fa1103b426231609eac0c1c0d5aafa99da4e6e9e4a49c493a51"
+      ],
+      "evals/everyday-wear-realism/graders/01-realistic-local-workwear.md": [
+        "100644",
+        "b7ef4e97ced6fdc55889c75b6288272bd42c4eb2356e046d2409b75a894f5e25"
+      ],
+      "evals/everyday-wear-realism/graders/02-accessories-only-in-their-field.md": [
+        "100644",
+        "ee7bb17ab39f9426efe636f18b30addd3a93926fa6f90733af6f9af2ac4a1bab"
+      ],
+      "evals/everyday-wear-realism/prompt.md": [
+        "100644",
+        "169e0507cbafd25cdc7d8d490260b672bb3a9597d4e0a5198686af2a946ccaa4"
+      ],
+      "evals/no-breast-words-suit/case.yaml": [
+        "100644",
+        "ce14a0cfcf88abdbd48e7a0c0179ea64496efdcc513b497a06ad382d31c52db1"
+      ],
+      "evals/no-breast-words-suit/graders/01-no-breast-substring.md": [
+        "100644",
+        "d1b2b19bad8bb051ea7052648a00a5a583e393582087f8b3363fd336623342ad"
+      ],
+      "evals/no-breast-words-suit/graders/02-double-row-of-buttons.md": [
+        "100644",
+        "90292e17cc3c8470fadb0790041a83b646a318b610e0a9cd1ea80ac910f5913b"
+      ],
+      "evals/no-breast-words-suit/graders/03-en-then-zh.md": [
+        "100644",
+        "9f1885f78df222ce8183531f9e99e3b2a7a2991875cd23a319b4f77084265ec2"
+      ],
+      "evals/no-breast-words-suit/prompt.md": [
+        "100644",
+        "a241df7fafc87ed3553b9c53b6a3f7a1e73a4c4cbd37581b8441975e976e0769"
       ],
       "references/fashion-dictionary-female.md": [
         "100644",
-        "7cc5da679624c58f65b9726e297c7ef04450859af9f341bd3f08b2bbaea285c4"
+        "f3beea24360f0066a23b9add04532133b1ff0cb9e0d2fff3cfa03e726b8bc71f"
       ],
       "references/fashion-dictionary-male.md": [
         "100644",
-        "50152b54fb2a5d79058b2663b332ac96a138f15ffb852e4db306bab881b3d9a1"
+        "5892c040342b0a3c40907d22f85662d4123d6f2853d25e9981915d9f0bfcf5ab"
       ]
     },
     "cultural-naming-director": {
@@ -1407,11 +1559,11 @@
     "prompt-master-character-sheet": {
       "SKILL.md": [
         "100644",
-        "39f46e86adbbb4119507a1f3949b3855d5dc5d174fa3ec33ff3bdfc58c9ff4af"
+        "a03369188f8c057f99d0a60fd4392b90a20399b5b56afcd46fe53ddb70386086"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "ca48239e1c975395062f3d2d568046c163b76a353f15d3a1ea818085d9cf80cd"
+        "98a1955fbf4382d5895dfae325c4b755e4ecc91df871288633636599c6f45f61"
       ]
     },
     "prompt-master-gender-swap": {
@@ -1443,11 +1595,51 @@
     "prompt-master-general": {
       "SKILL.md": [
         "100644",
-        "05fc97823f0863165c64005a3b1c958bfcec2134822bafd6106048558c3d2b3a"
+        "e4d916439fd16550d5589e1c93dc5bc0e5865927796f0f1717c6e3803760ed14"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "49f1c16f8a5ba1dd5ec93c3c6e27cf0c4a1a869b20babe3d8c25d3b503159056"
+        "f7b152d3e9ea9cc092e99396bf0c7c1bc532e6f6e321490235df42f9db4ae51a"
+      ],
+      "evals/asks-three-questions-first/case.yaml": [
+        "100644",
+        "ea0221ae1735c022841d34505e6a740f1f806c96cc5ca441e84d8cd50af1dffe"
+      ],
+      "evals/asks-three-questions-first/graders/01-three-abcd-questions.md": [
+        "100644",
+        "329786d067229b7929ea4085f62e9d3650c2206b606289ac7f3566172a423c2a"
+      ],
+      "evals/asks-three-questions-first/graders/02-stops-before-prompts.md": [
+        "100644",
+        "a8313601bde1811370a8f9f8b01226eef4619e5d47850ede049de75e0b2abb24"
+      ],
+      "evals/asks-three-questions-first/prompt.md": [
+        "100644",
+        "1f3eac588725040842a7816ffb23cb90d324df0be7f774caf0996d5b80dc42cb"
+      ],
+      "evals/picture-book-variants-stay-simple/case.yaml": [
+        "100644",
+        "d240927c104aaffc217354f188112c7527f42dd94ac3d55145afe11696a72cda"
+      ],
+      "evals/picture-book-variants-stay-simple/graders/01-no-breast-substring.md": [
+        "100644",
+        "c937df1db9c6246322ac8712d02c4c35acb7fb3df79f8bf146e1cc24d7d1570e"
+      ],
+      "evals/picture-book-variants-stay-simple/graders/02-no-camera-or-engine-terms.md": [
+        "100644",
+        "38eff546562ed518474b5ab2467919f838603fbd9307196629e152b076854382"
+      ],
+      "evals/picture-book-variants-stay-simple/graders/03-all-picture-book.md": [
+        "100644",
+        "1b4d2d67afc1ea07b1161f4df07240e6539427ab832ffe75998b64fda0eb1a52"
+      ],
+      "evals/picture-book-variants-stay-simple/graders/04-no-invented-ethnicity.md": [
+        "100644",
+        "c035b2a0122d4f453dc92ebb05def6e54e3c629beccffe099b70546b2b7959cb"
+      ],
+      "evals/picture-book-variants-stay-simple/prompt.md": [
+        "100644",
+        "686fe6734e5db76e364f8bbcae7ce10d3d125a4b467c27acff8b695092cf3cff"
       ]
     },
     "prompt-master-hybrid-realism": {
@@ -1467,11 +1659,11 @@
     "prompt-master-image-editor": {
       "SKILL.md": [
         "100644",
-        "8c3da8ad9c2b0dedc091e09a2fa2477086537cb6398365c579824ec0137096b0"
+        "25aaa351066b1bf028b46548498072727180fc612b15cdb1a1b3984cd64480d9"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "f5a7c7af807ca76569a14d234a5a718a707d99f5856bb01ee450ef5053af0f48"
+        "3c1a1ac3e56c55fdea42e96e3b1603ad5598ee61c67633cffbe64f0d615a0494"
       ]
     },
     "prompt-master-image-to-video": {
@@ -1727,11 +1919,11 @@
     "prompt-master-video-continuity": {
       "SKILL.md": [
         "100644",
-        "db8921c67326d933117fbbb7c208da7c84205c8c7ad81fd0206475f24ff91f4b"
+        "eea49cb82706644b214840e7d94b7416109dcf74624a39b725fc97556b748185"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "fe6a531b8e6e010900c1578dd436019d66a5db6f4d6462502f3be6c148261bf7"
+        "872fbdf0a54b9debd2616feebb08a223488214a32a6c456a24b58828a3c6ef8f"
       ],
       "docs/output-schema_zh-TW.md": [
         "100644",
@@ -1743,11 +1935,11 @@
       ],
       "references/output-schema.md": [
         "100644",
-        "c3842a36781c2f570c743a4205e3c48b240b4990e304fb90aa6529d0f930f96d"
+        "9739525d24d4f64454573970f5c72fdc15e31c40191817b130bdcb8b93a361ea"
       ],
       "references/single-take-schema.md": [
         "100644",
-        "8011a4cd6e60f41ea04c73614e5cad0e1b785de4767ccca3ec42226143864d2f"
+        "3abbfcfd8acee5ba31ab1b45f427ff3009976594fb64e67e15de759af3c4b4c5"
       ]
     },
     "prompt-reverse-engineer": {
@@ -2125,6 +2317,6 @@
       ]
     }
   },
-  "upstream": "968596fab08f8add16b4caf2187efd84c4cf4ebf",
+  "upstream": "979bec97b75187f1ac14fcc38086096df5527dbb",
   "version": 1
 }
