@@ -582,7 +582,7 @@
     ],
     ".claude/skills/prompt-master-otaku-anima/generation-log.md": [
       "100644",
-      "29cdefb6467c1873f786c30f94b4825f79bd4ffe"
+      "4033faaaf7fff82971e6b2bcdfabe255c74a9e09"
     ],
     ".claude/skills/prompt-master-otaku-anima/references/anima-prompt-guide.md": [
       "100644",
@@ -714,15 +714,19 @@
     ],
     ".claude/skills/prompt-master-toon-render/SKILL.md": [
       "100644",
-      "3c3cfb099fdcc884446f25c07be0daeacbca1b22"
+      "fdeaf32b2e2553a04944f60535414aa52ae57bc2"
     ],
     ".claude/skills/prompt-master-toon-render/docs/SKILL_zh-TW.md": [
       "100644",
-      "2f1d6973ef5220e4e7c7792ab0ace08f47dcddab"
+      "17d63bf635f7fcdbb0ed21f3034af2ce08eec266"
+    ],
+    ".claude/skills/prompt-master-toon-render/references/video-mode.md": [
+      "100644",
+      "0023f1e11dbb8e446ff67ccdc75cd2440e9fdfd3"
     ],
     ".claude/skills/prompt-master-toon-render/references/worked-example.md": [
       "100644",
-      "fe0a6827ec5b6d9f4ae322ddab11cf127cc7783a"
+      "ac1f41fe2f18cb34d51d1e4a56d4311f22cb842c"
     ],
     ".claude/skills/prompt-master-video-continuity/SKILL.md": [
       "100644",
@@ -1102,7 +1106,7 @@
     ],
     "README.md": [
       "100644",
-      "4ca11e355310b79cf0763ad98c5a8d949742d165"
+      "14d87892744f9391c9b99506d4baf0491ebefaf6"
     ],
     "prompts/cryosleep-bay-keel-axis.txt": [
       "100644",
@@ -1757,7 +1761,7 @@
       ],
       "generation-log.md": [
         "100644",
-        "e943d6dc400cb187ee41b535ff1e93aaa318001a90f80b661f75c425cbb82eb2"
+        "9c989b8c48b017e7118c0f9e7d4cb3f97e9c122dcc69696a2e0dd85fdfc6be11"
       ],
       "references/anima-prompt-guide.md": [
         "100644",
@@ -1905,15 +1909,19 @@
     "prompt-master-toon-render": {
       "SKILL.md": [
         "100644",
-        "100bfc97d420ff0e106022b5b111f2d2ade015d604c184d74e5a507b43c859f6"
+        "baeaf027933aa89c5b4b267fed5661b5740f7eb3b906eb2870e4fc00370a9a3a"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "1a85a053f6749ac9badcd7ef2fac9308de05e503d4f6ae80f11b65de2424b5a3"
+        "f3ffa0af3181c493e1a70f7c362885814336a2a1eae6785ad5fece72a1fd2c83"
+      ],
+      "references/video-mode.md": [
+        "100644",
+        "9af35175cf8b22eedfa19e0f780d4998be87a001f3b883c1f8fefb1d288763b4"
       ],
       "references/worked-example.md": [
         "100644",
-        "d489f01f808d74a0c1d91a76501adcef26a1e38a3a0e87e0855e1ee81494f4f2"
+        "c7268d827961db7336ad953eec2ced3784c2d25ae112bd463527edd82467ba69"
       ]
     },
     "prompt-master-video-continuity": {
@@ -2317,6 +2325,6 @@
       ]
     }
   },
-  "upstream": "979bec97b75187f1ac14fcc38086096df5527dbb",
+  "upstream": "42f375f2cb979c75faf8ecba8ce40f89abddde7a",
   "version": 1
 }
