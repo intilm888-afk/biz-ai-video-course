@@ -714,11 +714,71 @@
     ],
     ".claude/skills/prompt-master-toon-render/SKILL.md": [
       "100644",
-      "fdeaf32b2e2553a04944f60535414aa52ae57bc2"
+      "2151b6cd76eb6d917d1cfdcf5a6f4f90e2f87499"
     ],
     ".claude/skills/prompt-master-toon-render/docs/SKILL_zh-TW.md": [
       "100644",
-      "17d63bf635f7fcdbb0ed21f3034af2ce08eec266"
+      "ddaad86ea8697595402fa50166bb131bd880e298"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/case.yaml": [
+      "100644",
+      "b4204e661674b844f52fe7e75b6a2431a4503215"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/graders/01-english-prompt-is-shorter.md": [
+      "100644",
+      "514a5f395c5ad5ac20318c42698522ea5357eb2e"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/graders/02-prompt-states-the-sprite.md": [
+      "100644",
+      "00ab78622c667553af1119e31b487efcdaa5b0aa"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/graders/03-prompt-does-not-describe.md": [
+      "100644",
+      "cf61f74d94fefb4c398abc620b31f7f597c1e2fd"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/graders/04-prompt-describes-the-wings.md": [
+      "100644",
+      "8bfcea86145504e0b61dfd157ac20c38b40dc7a2"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/airborne-creature-from-playblast/prompt.md": [
+      "100644",
+      "d74dd95916ec36f9eeea80b7ad56e48616e29a0f"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/case.yaml": [
+      "100644",
+      "b26bd90926287c57d59517fef4245937d9d17f28"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/01-english-prompt-is-shorter.md": [
+      "100644",
+      "514a5f395c5ad5ac20318c42698522ea5357eb2e"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/02-prompt-makes-image-6.md": [
+      "100644",
+      "34eb1d3ad7b8f949f882e925d37f139823f5b9e7"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/03-prompt-says-image-1.md": [
+      "100644",
+      "9b52f6618e579f048b8e3034069c7d86cfa53a4c"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/04-prompt-keeps-the-rain.md": [
+      "100644",
+      "6c1714b5d3a87214ea97bee3d8e7916b038fdead"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/05-prompt-describes-the-grass.md": [
+      "100644",
+      "7cbde7b83bd7439b1137adb0529bd864c5a64135"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/06-prompt-limits-brush-strokes.md": [
+      "100644",
+      "b194f7baf4fea4874463fd5c669a86e7e0f38ccd"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/graders/07-reply-keeps-the-foxs.md": [
+      "100644",
+      "161cfeedd68eeda5216e44cd2d4014963f8802d8"
+    ],
+    ".claude/skills/prompt-master-toon-render/evals/rainy-night-production-models/prompt.md": [
+      "100644",
+      "c4b2851373c52c7e2a85afea99c42325d59ea5c7"
     ],
     ".claude/skills/prompt-master-toon-render/references/video-mode.md": [
       "100644",
@@ -1909,11 +1969,71 @@
     "prompt-master-toon-render": {
       "SKILL.md": [
         "100644",
-        "baeaf027933aa89c5b4b267fed5661b5740f7eb3b906eb2870e4fc00370a9a3a"
+        "9d65c96c473880ac68b67b7fcd5563cd33b89c07e8d9c52edfd3c07992dee3b9"
       ],
       "docs/SKILL_zh-TW.md": [
         "100644",
-        "f3ffa0af3181c493e1a70f7c362885814336a2a1eae6785ad5fece72a1fd2c83"
+        "1f125dab3ffa661834bd99fe52dcd0e5835e51645859de1f0a108c0f2bd0b112"
+      ],
+      "evals/airborne-creature-from-playblast/case.yaml": [
+        "100644",
+        "57fa8319cceabb959b3b51734d212686d53940afc22ce08164cc42eb437b8343"
+      ],
+      "evals/airborne-creature-from-playblast/graders/01-english-prompt-is-shorter.md": [
+        "100644",
+        "d950f48f813fa1ec753887962640d9d92e55688292aa2ff26105ed2257e4a6bb"
+      ],
+      "evals/airborne-creature-from-playblast/graders/02-prompt-states-the-sprite.md": [
+        "100644",
+        "b0c616bc71dc3dda277c78c6b7a4f57af53eda3f739619e0ae315635d765829c"
+      ],
+      "evals/airborne-creature-from-playblast/graders/03-prompt-does-not-describe.md": [
+        "100644",
+        "c15596a571caf3de54ac245d459c3d41fbbd78e163e270e5802a2ed10039b710"
+      ],
+      "evals/airborne-creature-from-playblast/graders/04-prompt-describes-the-wings.md": [
+        "100644",
+        "fba0dcfa0b2c436c60d008c694bb93799a03f9101fab34e01bd9cff9982bb48e"
+      ],
+      "evals/airborne-creature-from-playblast/prompt.md": [
+        "100644",
+        "b4eb9b2de2b7c8f981e653a7dc1ec9bfe95dde031fb12c819df6ad491c308fab"
+      ],
+      "evals/rainy-night-production-models/case.yaml": [
+        "100644",
+        "2d4408ec5d7318f16c009dfc584466635f4c0ec1ba27dbd97274e310b439f64f"
+      ],
+      "evals/rainy-night-production-models/graders/01-english-prompt-is-shorter.md": [
+        "100644",
+        "d950f48f813fa1ec753887962640d9d92e55688292aa2ff26105ed2257e4a6bb"
+      ],
+      "evals/rainy-night-production-models/graders/02-prompt-makes-image-6.md": [
+        "100644",
+        "2a1ca3a04775918fc7bf063f40cbdb3583560233e79bb43b502305864e401dd6"
+      ],
+      "evals/rainy-night-production-models/graders/03-prompt-says-image-1.md": [
+        "100644",
+        "01d3ff9fd21fb0635b6f11e807ce6fdfb06baf75dfe29d35ed7c632fff4219c8"
+      ],
+      "evals/rainy-night-production-models/graders/04-prompt-keeps-the-rain.md": [
+        "100644",
+        "8a419f0452749b277b7f338958cdc811fff2181b9f751961acf176554bdebac7"
+      ],
+      "evals/rainy-night-production-models/graders/05-prompt-describes-the-grass.md": [
+        "100644",
+        "364d07930cdc3b4d6a7d41ded807808079b3c61058e81ea50d285b1f2c49348e"
+      ],
+      "evals/rainy-night-production-models/graders/06-prompt-limits-brush-strokes.md": [
+        "100644",
+        "e5c0f59a975ccd957ecbbc25cc4c8673770e60f205b330a76e8a8ed79809df5f"
+      ],
+      "evals/rainy-night-production-models/graders/07-reply-keeps-the-foxs.md": [
+        "100644",
+        "d9384904c56d5289cb1b214a1f8c526c7f278c1180092f681cf0d8609e9dde85"
+      ],
+      "evals/rainy-night-production-models/prompt.md": [
+        "100644",
+        "5532862f0316007884dbaf8f49c483be020afcfbbb48726c6ee8cfd2d4ac4c6b"
       ],
       "references/video-mode.md": [
         "100644",
@@ -2325,6 +2445,6 @@
       ]
     }
   },
-  "upstream": "42f375f2cb979c75faf8ecba8ce40f89abddde7a",
+  "upstream": "82ed51274b30e40d1f8a805fc4225557d9fa04c7",
   "version": 1
 }
